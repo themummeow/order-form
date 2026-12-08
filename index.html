@@ -399,8 +399,9 @@ const GROUPS = {
 
 function resolvePage(){
   const p = new URLSearchParams(window.location.search).get('type');
-  // ไม่มี ?type= ให้ใช้กลุ่ม acrylic เป็นค่าเริ่มต้น
-  const key = (p === null) ? 'acrylic' : p;
+  // ไม่มี ?type= = หน้ารวม แสดงทุกรายการ ไม่เลือกรายการให้อัตโนมัติ
+  if(p === null) return { title: '', allowed: Object.keys(PRICE_DB_ALL), preset: null };
+  const key = p;
   if(!GROUPS[key]) return null;
   return { title: GROUPS[key].title, allowed: GROUPS[key].items, preset: GROUPS[key].items[0] };
 }
