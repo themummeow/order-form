@@ -959,7 +959,7 @@ function sendOrder(){
   });
 
   // ── ส่งข้อมูลไป Google Sheet (URL เดียวกันทุกหน้า) ──
-  fetch('https://script.google.com/macros/s/AKfycbxpGMhxdUBbxjNmNLxVlPTO2c1985unjBpsO4znZWjHC10uhn8XCL5NZRO0PeR_bkg/exec',{method:'POST',mode:'no-cors',body:data,keepalive:true})
+  fetch('https://script.google.com/macros/s/AKfycbza-UK4-zJgwPF_NOmUpUlDu27y3Tigt9tMi37gzEhpskZWpBjzruVO5KMux2K4w0qk/exec',{method:'POST',mode:'no-cors',body:data,keepalive:true})
     .catch(err=>console.error('Error:',err))
     .finally(()=>{
       document.getElementById('twitter').value=''; document.getElementById('line').value=''; document.getElementById('drive_link').value='';
