@@ -83,11 +83,11 @@ input:focus, select:focus { outline:none; border-color:#76615b; }
   </div>
 
   <div class="info-box">
-    <div style="margin-bottom:8px;"><strong>Lot.151 : สินค้าถึงไทย 25 ก.พ. 70 เนื่องจากเป็นรอบผลิตหลังปีใหม่และก่อนตรุษจีนอาจล่าช้ากว่าปกติ</strong></div>
+    <div style="margin-bottom:8px;"><strong>Lot.152 : สินค้าถึงไทย 25 ก.พ. 70 เนื่องจากเป็นรอบหลังปีใหม่และตรุษจีนของอาจช้ากว่าปกติ</strong></div>
     <div style="margin-bottom:8px;"><strong>อะครีิลิคครบโควต้า 4,000 ชิ้นปิดรับทันที</strong></div>
     <div style="margin-bottom:8px;"><strong>กรุณาอ่านรายละเอียดก่อนสั่งผลิต:</strong></div>
     <div style="margin-bottom:8px;"><a href="https://themummeow.carrd.co/#tos" target="_blank">คลิกอ่านที่นี่</a> หากส่งออเดอร์ = ยอมรับเงื่อนไข</div>
-    <div style="margin-bottom:8px;">🚨 ปิดรับรอบศุกร์ที่ 9 ม.ค. 69 เวลา 22.00 น.</div>
+    <div style="margin-bottom:8px;">🚨 ปิดรับรอบวันศุกร์ 9 ม.ค. 70 เวลา 22.00 น.</div>
     <div style="border-top:1px solid #f1dbf0; padding-top:10px; font-weight:bold;">📁 กรุณานำไฟล์งานลง Google Drive ก่อนกรอกฟอร์ม</div>
   </div>
 
@@ -171,7 +171,7 @@ input:focus, select:focus { outline:none; border-color:#76615b; }
 // ================================================================
 const PRICE_DB_ALL = {
 
-   "pro พวงกุญแจ/อะคริลิตไม่เจาะรู ❌คละลายไม่ได้|ฟรีไข่ปลา": {
+  "pro พวงกุญแจ/อะคริลิตไม่เจาะรู ❌คละลายไม่ได้": {
     "3cm เจาะรูพวงกุญแจ": {"50 ❌คละลายไม่ได้":120,"100 ❌คละลายไม่ได้":230,"200 ❌คละลายไม่ได้":400},
     "3cm ไม่เจาะรู": {"50 ❌คละลายไม่ได้":120,"100 ❌คละลายไม่ได้":230,"200 ❌คละลายไม่ได้":400},
     "4cm เจาะรูพวงกุญแจ": {"50 ❌คละลายไม่ได้":140,"100 ❌คละลายไม่ได้":260,"200 ❌คละลายไม่ได้":500},
@@ -179,11 +179,6 @@ const PRICE_DB_ALL = {
     "5cm เจาะรูพวงกุญแจ": {"50 ❌คละลายไม่ได้":150,"100 ❌คละลายไม่ได้":280,"200 ❌คละลายไม่ได้":520},
     "5cm ไม่เจาะรู": {"50 ❌คละลายไม่ได้":150,"100 ❌คละลายไม่ได้":280,"200 ❌คละลายไม่ได้":520}
 
-  },
-
-
-  "pro card holder": {
-    "6.8x11cm": {"50 ชิ้น":495,"100 ชิ้น":790,"200 ชิ้น":1500}
   },
 
 
@@ -209,7 +204,7 @@ const PRICE_DB_ALL = {
     "4 cm":{"20":220,"30":315,"50":500,"100":950}
   },
 
-  "Griptok เคลือบนูนฐานใส คละได้ 10 ลายต่อแบบ": {
+    "Griptok เคลือบนูนฐานใส คละได้ 10 ลายต่อแบบ": {
     "5cm":{"10":290,"20":480,"30":660,"50":1000,"100":1800},
     "6cm":{"10":310,"20":520,"30":7200,"50":1100,"100":2000}
   },
@@ -252,7 +247,7 @@ const PRICE_DB_ALL = {
 
   "ตัวหนีบอะคริลิค 4 cm": { "4 cm":{"20 ❌คละลายไม่ได้":300,"30 ❌คละลายไม่ได้":435,"50 ❌คละลายไม่ได้":700,"100 ❌คละลายไม่ได้":1300} },
 
-  "ตัวถนอมสายชาร์จอะคริลิค": { "3 cm":{"20":120,"30":170,"50":280,"100":470} },
+  "ตัวถนอมสายชาร์จอะคริลิค": { "3 cm":{"20":120,"30":170,"50":280,"100 ชิ้น ❌คละไม่ได้":450} },
 
   "พวงกุญแจห้อยคู่": { "4+2 cm":{"20":260,"30":375,"50":575},"5+2 cm":{"20":280,"30":400,"50":600} },
 
@@ -283,12 +278,12 @@ const PRICE_DB_ALL = {
   "cardholder สั่งมากกว่า 110 ชิ้น": {
     "6.8x11 cm": {"110 ชิ้นขึ้นไป":8.5,"200 ชิ้นขึ้นไป":8,"300 ชิ้นขึ้นไป":7.9}
   },
+  
+ "ผ้าห่มนุ่ม": { "100x150cm": {"1":290} },
 
-    "ผ้าห่มนุ่ม": { "100x150cm": {"1":290} },
-
-    "🆕 ถุง PE": { "20x27cm": {"200":360,"500":630,"1000":1200} },
-
-  "photocard เคลือบด้าน": { "5.4x8.5cm": {"200":80,"500":185,"1000":230} },
+  "🆕 ถุง pe": { "20x27cm": {"200":360,"500":630,"1000":1200} },
+  
+  "photocard เคลือบด้าน": { "5.4x8.5cm": {"200":80,"500":185,"1000":230}, "15x5cm":{"200แผ่น":180} },
 
   "ถุงPVC bag สกรีน UV": { "16x20 cm":{"10":160} },
 
@@ -326,7 +321,7 @@ const PRICE_DB_ALL = {
 
   "🆕💥ทดลองผลิต collagebook": { "11x14 cm":{"1":150,"10":690,"20":1200,"50":2750} },
 
-  "กระจก": { "7 cm":{"50":250,"100":390} },
+  "กระจก": { "7 cm":{"50":250,"100":450} },
 
   "carabiner หนา 3mm": { "7cm": {"10":180,"30":480,"50":750,"100":1400} }
 
@@ -342,7 +337,7 @@ const GROUPS = {
   acrylic: {
     title: "กลุ่ม A: พวงกุญแจ / สแตนดี้ / อะคริลิค",
     items: [
-      "pro พวงกุญแจ/อะคริลิตไม่เจาะรู ❌คละลายไม่ได้|ไม่มีไข่ปลา",
+      "pro พวงกุญแจ/อะคริลิตไม่เจาะรู ❌คละลายไม่ได้",
       "📥pro กิ๊บติดผม/hair clip",
       "พวงกุญแจอะคริลิค ด้านเดียว(ราคาปกติ)",
       "สแตนดี้อะคริลิค ด้านเดียว(ราคาปกติ)",
@@ -365,11 +360,11 @@ const GROUPS = {
   },
   bag: {
     title: "กลุ่ม B: ถุง",
-    items: ["ถุงสปัน", "ถุง Eco bag 1 Logo", "ถุง Eco bag พิมพ์เต็มใบ","📥ทดลอง mini slogan","🆕 ถุง PE"]
+    items: ["ถุงสปัน", "ถุง Eco bag 1 Logo", "ถุง Eco bag พิมพ์เต็มใบ","📥ทดลอง mini slogan","🆕 ถุง pe","ถุงPVC bag สกรีน UV"]
   },
   card: {
     title: "กลุ่ม C: Card",
-    items: ["card holder แบบแข็ง", "cardholder สั่งมากกว่า 110 ชิ้น", "pro card holder 111 ขิ้น","pro card holder ซื้อ 100 ฟรี 10"]
+    items: ["card holder แบบแข็ง", "cardholder สั่งมากกว่า 110 ชิ้น", "pro card holder 111 ขิ้น","pro card holder"]
   },
   d: {
     title: "กลุ่ม D: สินค้าเดี่ยว / ทดลอง",
@@ -398,18 +393,14 @@ const GROUPS = {
       "🆕💥ทดลองผลิต collagebook",
       "กระจก",
       "carabiner หนา 3mm",
-      "ผ้าห่มนุ่ม"
+      "ผ้าห่มนุ่ม"
     ]
   }
 };
 
 function resolvePage(){
-  const p = new URLSearchParams(window.location.search).get('type');
-  // ไม่มี ?type= = หน้ารวม แสดงทุกรายการ ไม่เลือกรายการให้อัตโนมัติ
-  if(p === null) return { title: '', allowed: Object.keys(PRICE_DB_ALL), preset: null };
-  const key = p;
-  if(!GROUPS[key]) return null;
-  return { title: GROUPS[key].title, allowed: GROUPS[key].items, preset: GROUPS[key].items[0] };
+  // หน้ารวม: แสดงทุกรายการ ไม่แบ่ง type และไม่เลือกรายการให้อัตโนมัติ
+  return { title: '', allowed: Object.keys(PRICE_DB_ALL), preset: null };
 }
 const PAGE = resolvePage();
 const PRICE_DB = {};
@@ -529,7 +520,22 @@ const FREE_QTY_LABEL = "200 ชิ้น";
 function isFreeQty(type){ return type.indexOf(FREE_QTY_PREFIX) === 0; }
 
 // ⭐ รายการไข่ปลา
-const FISH_ITEM = "pro พวงกุญแจ/อะคริลิตไม่เจาะรู ❌คละลายไม่ได้|ไม่มีไข่ปลา";
+const FISH_ITEM = "pro พวงกุญแจ/อะคริลิตไม่เจาะรู ❌คละลายไม่ได้";
+// ⭐ หัวข้อไข่ปลาแสดงเฉพาะขนาดที่เป็นแบบ "เจาะรูพวงกุญแจ"
+const FISH_SIZE_WORD = "เจาะรูพวงกุญแจ";
+function fishOn(item){
+  if(!item) return false;
+  const type = item.querySelector('.p-type').value;
+  const size = item.querySelector('.p-size').value;
+  return type === FISH_ITEM && size.indexOf(FISH_SIZE_WORD) !== -1;
+}
+function updateFishBox(pc){
+  const item = document.getElementById(`product-${pc}`);
+  const on = fishOn(item);
+  document.getElementById(`fish-${pc}`).style.display = on ? 'block' : 'none';
+  if(!on){ document.getElementById(`fishchoice-${pc}`).value = ''; }
+  updateFishQty(pc);
+}
 
 // ⭐ รายการที่มีช่องอะไหล่ (ชิ้นละ 2 บาท)
 const PART_ITEM = "พวงกุญแจอะคริลิค ด้านเดียว(ราคาปกติ)";
@@ -578,11 +584,13 @@ const FISH_COLORS = [
 
 // ⭐ ค่าไข่ปลา เส้นละ 0.4 บาท (เฉพาะรับไข่ปลา)
 const FISH_FEE_PER_PIECE = 0.4;
+// ⭐ ถือว่า "รับไข่ปลา" ทุกตัวเลือกที่ขึ้นต้นด้วยคำว่า รับไข่ปลา (เปลี่ยนข้อความตัวเลือกได้ สียังแสดง)
+function isFishYes(choice){ return String(choice||'').trim().indexOf('รับไข่ปลา') === 0; }
 function getFishFee(item){
   const type = item.querySelector('.p-type').value;
-  if(type !== FISH_ITEM) return 0;
+  if(!fishOn(item)) return 0;
   const choice = item.querySelector('.p-fish-choice').value;
-  if(choice !== 'รับไข่ปลา  (หากเลือกสีเอง+เพิ่ม)') return 0;
+  if(!isFishYes(choice)) return 0;
   const pieces = parseInt(item.querySelector('.p-qty').value) || 0;
   return Math.round(pieces * FISH_FEE_PER_PIECE * 100) / 100;
 }
@@ -702,7 +710,7 @@ function addProduct(){
         ${Object.keys(PRICE_DB).map(type => `<option value="${type}">${type}</option>`).join('')}
       </select>
       <label>ขนาด</label>
-      <select class="p-size" id="size-${pc}" onchange="updateQtys(${pc}); calculateTotal()">
+      <select class="p-size" id="size-${pc}" onchange="updateQtys(${pc}); updateFishBox(${pc}); calculateTotal()">
         <option value="">-- เลือกประเภทก่อน --</option>
       </select>
       <label id="qtylabel-${pc}">จำนวน</label>
@@ -778,14 +786,14 @@ function updateFishQty(pc){
   const colorWrap = document.getElementById(`fishcolorwrap-${pc}`);
   const fishQty = document.getElementById(`fishqty-${pc}`);
   const colorSel = document.getElementById(`fishcolor-${pc}`);
-  if(type !== FISH_ITEM){
+  if(!fishOn(item)){
     qtyWrap.style.display = 'none';
     colorWrap.style.display = 'none';
     updateFishImg(pc);
     return;
   }
-  if(choice === 'รับไข่ปลา'){
-    qtyWrap.style.display = 'block';
+  if(isFishYes(choice)){
+    qtyWrap.style.display = 'none'; // จำนวนไข่ปลา = จำนวนที่สั่งอัตโนมัติ ไม่ต้องให้ลูกค้าเลือก
     colorWrap.style.display = 'block';
     fishQty.innerHTML = acrylicQty
       ? `<option value="${acrylicQty}" selected>${acrylicQty}</option>`
@@ -817,14 +825,14 @@ function updateFishImg(pc){
 
 function fishValid(item){
   const type = item.querySelector('.p-type').value;
-  if(type !== FISH_ITEM) return true;
+  if(!fishOn(item)) return true;
   const choice = item.querySelector('.p-fish-choice').value;
   if(!choice) return false;
-  if(choice === 'รับไข่ปลา'){
+  if(isFishYes(choice)){
     const fq = item.querySelector('.p-fish-qty').value;
     const aq = item.querySelector('.p-qty').value;
     const color = item.querySelector('.p-fish-color').value;
-    return !!fq && fq === aq && !!color;
+    return !!aq && !!color;
   }
   return true;
 }
@@ -839,10 +847,7 @@ function updateExtraInfo(pc){
   const extraNote = document.getElementById(`extra-note-${pc}`);
   const extraLbl  = document.getElementById(`extra-lbl-${pc}`);
   const extraInp  = document.getElementById(`extra-input-${pc}`);
-  const fishBox = document.getElementById(`fish-${pc}`);
-  fishBox.style.display = (type === FISH_ITEM) ? 'block' : 'none';
-  if(type !== FISH_ITEM){ document.getElementById(`fishchoice-${pc}`).value = ''; }
-  updateFishQty(pc);
+  updateFishBox(pc);
   const partBox = document.getElementById(`part-${pc}`);
   partBox.style.display = isPartItem(type) ? 'block' : 'none';
   if(!isPartItem(type)){ document.getElementById(`plus-${pc}`).value = ''; }
@@ -952,7 +957,7 @@ function sendOrder(){
     const fishChoice=item.querySelector('.p-fish-choice')?item.querySelector('.p-fish-choice').value:'';
     const fishQtyVal=item.querySelector('.p-fish-qty')?item.querySelector('.p-fish-qty').value:'';
     const fishColorVal=item.querySelector('.p-fish-color')?item.querySelector('.p-fish-color').value:'';
-    const fishInfo=fishChoice==='รับไข่ปลา' ? `รับไข่ปลา ${fishQtyVal} ชิ้น (${fishColorVal})` : (fishChoice||'');
+    const fishInfo=isFishYes(fishChoice) ? `รับไข่ปลา ${fishQtyVal} ชิ้น (${fishColorVal})` : (fishChoice||'');
     const extraVal=[fishInfo, extraInp?extraInp.value.trim():''].filter(Boolean).join(' | ');
     const unitPrice=getPrice(type,size,qty), price=isPerPiece(type)?unitPrice*unitQty:unitPrice;
     const partFee=getPartFee(item);
